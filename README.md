@@ -1,70 +1,204 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 🧠 Smart AI Presentation Agent
 
-## Available Scripts
+## Create stunning AI-generated PowerPoint & PDF presentations in seconds.
 
-In the project directory, you can run:
+This web app uses Google Gemini Flash API and React.js to automatically generate slide outlines and corresponding slide designs. Users can preview AI-designed slides, export them to PPTX or PDF, and watch a smooth progress stream while slides are being generated.
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🚀 Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🎨 AI-Powered Presentation Creation
 
-### `npm test`
+- Automatically generates slide outlines based on your topic.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Creates HTML + TailwindCSS-based slide designs using Gemini AI.
 
-### `npm run build`
+- Supports 4–6 slides per topic with customizable styles.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 💾 Export Options
 
-### `npm run eject`
+- Export your slides as:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+  - PowerPoint (`.pptx`)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+  - PDF (`.pdf`)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 🌈 Modern & Interactive UI
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Built with TailwindCSS and Flowbite UI.
 
-## Learn More
+- Neon gradient loading overlay with glowing text animation.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Smooth progress tracking for slide generation and rendering.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### ⚙️ Streaming & Progress Feedback
 
-### Code Splitting
+- Real-time progress updates during slide generation.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- Displays stages like:
 
-### Analyzing the Bundle Size
+  - “Generating Slides”
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+  - “Rendering Slides”
 
-### Making a Progressive Web App
+  - “Your Slides Are Ready!”
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 📸 HTML-to-Image Slide Rendering
 
-### Advanced Configuration
+- Renders each AI-generated slide as a canvas image for export.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Ensures all slides maintain 16:9 aspect ratio.
+&nbsp;
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Tech Stack
 
-### `npm run build` fails to minify
+| Technology                     | Purpose                          |
+| ------------------------------ | -------------------------------- |
+| **React.js (Vite/CRA)**        | Frontend framework               |
+| **Tailwind CSS**               | Styling & design                 |
+| **Axios**                      | API calls to Google Gemini       |
+| **PptxGenJS**                  | PPTX file generation             |
+| **jsPDF**                      | PDF export                       |
+| **html2canvas**                | Rendering slides to image format |
+| **Flowbite UI**                | Prebuilt component styling       |
+| **Lucide Icons / React Icons** | Iconography                      |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🧠 How It Works
+
+1. User enters a topic in the text area.
+
+2. App sends a prompt to Gemini API to generate a JSON-based slide outline.
+
+3. For each slide:
+
+  - Another API call generates HTML + TailwindCSS slide layout.
+
+  - The rendered slides are converted to image canvases.
+
+4. Finally, user can preview, download PPTX, or export as PDF.
+## ⚡️ Project Setup
+
+### 1️⃣ Clone the Repository
+``` bash
+git clone https://github.com/your-username/ai-presentation-agent.git
+cd ai-presentation-agent
+```
+### 2️⃣ Install Dependencies
+
+`npm install`
+
+### 3️⃣ Setup Environment Variables
+
+Create a `.env` file in the root directory and add your Google Gemini API key:
+``` bash
+REACT_APP_API_KEY=your_google_gemini_api_key_here 
+```
+
+### 4️⃣ Start the Development Server
+
+`npm start`
+
+The app will be available at http://localhost:3000.
+
+## 🖼️ Screenshots
+
+| Preview           | Description                                  |
+| ----------------- | -------------------------------------------- |
+| 🧠 Topic Input    | Enter your topic for AI slide generation     |
+| 🧩 Slide Outline  | AI-generated structured slide outline        |
+| 🎨 Preview Slides | See all generated slides with custom styling |
+| 📤 Export Options | Download as PPTX or PDF with one click       |
+
+### 🧠 Topic Input
+
+![Topic Input](./screenshots/TopicInput.png)
+
+### 🧩 Slide Outline
+
+![Slide Outline](./screenshots/SlideOutline.png)
+
+### 🎨 Preview Slides
+
+![Preview Slides](./screenshots/PreviewSlides.png)
+
+### 📤 Export Options
+
+![Export Options](./screenshots/ExportOptions.png)
+## 🧩 Folder Structure
+```bash
+📁 ai-presentation-agent
+├── 📂 public
+├── 📂 screenshort
+├── 📂 src
+│   ├── App.js
+│   ├── index.js
+│   ├── 📂 component
+│   │   ├── header.js
+│   │   ├── sliderCard.js
+│   │   └── LoadingScreen.js
+│   └── 📜 index.css
+├── 📜 package.json
+├── 📜 .env
+├── 📜 README.md
+└── 📜 tailwind.config.js
+```
+## 🔑 Environment Variables
+
+| Variable            | Description                           |
+| ------------------- | ------------------------------------- |
+| `REACT_APP_API_KEY` | Your Gemini API key from Google Cloud |
+
+🧩 Make sure your API key has access to `gemini-2.0-flash` model.
+
+
+## 🧰 Commands
+
+| Command          | Description                                |
+| ---------------- | ------------------------------------------ |
+| `npm start`      | Start development server                   |
+| `npm run build`  | Build for production                       |
+| `npm run deploy` | (optional) Deploy to GitHub Pages / Vercel |
+
+## 🌐 Deployment
+
+You can easily deploy this project using:
+
+- Vercel
+
+- Netlify
+
+- GitHub Pages
+
+Example build command:
+
+`npm run build`
+
+Then deploy the `/build` folder.
+
+## 💬 Future Enhancements 
+
+- 🔁 Add real-time streaming using Server-Sent Events (SSE)
+
+- 🎙️ Add voice-based input for topic generation
+
+- 🎨 Theme customization (Dark/Light/Neon modes)
+
+- 📊 Auto-generate charts & infographics
+
+- 🤖 Chat-like “Slide Assistant” for guided creation
+## 👨‍💻 Author
+
+**Chandan Sendha (Chandan S.)**
+- 🧑‍💻 Full Stack Developer | AI + React Enthusiast
+- 📍 Infosys, Hyderabad
+- 📚 Creator of Digital Web Enablement
+
+> 💌 **“Turning prompts into pixels — one slide at a time.”**
+## 🪪 License
+
+This project is licensed under the MIT License – feel free to modify and use it with credit.
+
